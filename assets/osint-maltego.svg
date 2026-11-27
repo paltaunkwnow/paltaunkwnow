@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="32" viewBox="0 0 113 32" role="img" aria-label="Maltego">
+  <title>Maltego</title>
+  <rect x="0.5" y="0.5" width="112" height="31" rx="7" fill="#E4572E" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2.1" fill="#FFFFFF" stroke="none"/><circle cx="17.5" cy="6" r="2.1" fill="#FFFFFF" stroke="none"/><circle cx="12" cy="17.5" r="2.1" fill="#FFFFFF" stroke="none"/><path d="M7.8 8.2 10.4 15.6M15.6 7.6 13.4 15.6M8 7.2h7.4"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">Maltego</text>
+</svg>

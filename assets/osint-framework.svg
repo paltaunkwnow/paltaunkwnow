@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="173" height="32" viewBox="0 0 173 32" role="img" aria-label="OSINT Framework">
+  <title>OSINT Framework</title>
+  <rect x="0.5" y="0.5" width="172" height="31" rx="7" fill="#0F766E" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6.2v6.2H4Z"/><path d="M13.8 4H20v6.2h-6.2Z"/><path d="M4 13.8h6.2V20H4Z"/><path d="M13.8 13.8H20V20h-6.2Z"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">OSINT Framework</text>
+</svg>

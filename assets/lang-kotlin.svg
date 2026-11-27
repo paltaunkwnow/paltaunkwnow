@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="32" viewBox="0 0 99 32" role="img" aria-label="Kotlin">
+  <title>Kotlin</title>
+  <rect x="0.5" y="0.5" width="98" height="31" rx="7" fill="#7F52FF" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="#FFFFFF"><path d="M24 24H0V0h24L12 12Z"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">Kotlin</text>
+</svg>

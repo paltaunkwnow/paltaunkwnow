@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="32" viewBox="0 0 103 32" role="img" aria-label="Amass">
+  <title>Amass</title>
+  <rect x="0.5" y="0.5" width="102" height="31" rx="7" fill="#2F6FED" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2" fill="#FFFFFF" stroke="none"/><circle cx="12" cy="5.5" r="2" fill="#FFFFFF" stroke="none"/><circle cx="19" cy="12" r="2" fill="#FFFFFF" stroke="none"/><circle cx="12" cy="18.5" r="2" fill="#FFFFFF" stroke="none"/><path d="M6.7 10.8 10.4 7M13.6 7 17.3 10.8M17.3 13.2 13.6 17M10.4 17 6.7 13.2"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">Amass</text>
+</svg>

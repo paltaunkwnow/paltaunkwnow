@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="32" viewBox="0 0 118 32" role="img" aria-label="BuiltWith">
+  <title>BuiltWith</title>
+  <rect x="0.5" y="0.5" width="117" height="31" rx="7" fill="#0369A1" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 7.2 12 11.4 4 7.2Z"/><path d="M4 11.2 12 15.4 20 11.2"/><path d="M4 15.2 12 19.4 20 15.2"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">BuiltWith</text>
+</svg>

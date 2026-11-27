@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="32" viewBox="0 0 109 32" role="img" aria-label="Shodan">
+  <title>Shodan</title>
+  <rect x="0.5" y="0.5" width="108" height="31" rx="7" fill="#C7352C" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.2"/><circle cx="12" cy="12" r="1.7" fill="#FFFFFF" stroke="none"/><path d="M12 3.1V6.2M12 17.8v3.1M3.1 12H6.2M17.8 12h3.1"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">Shodan</text>
+</svg>

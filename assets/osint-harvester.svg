@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="32" viewBox="0 0 146 32" role="img" aria-label="theHarvester">
+  <title>theHarvester</title>
+  <rect x="0.5" y="0.5" width="145" height="31" rx="7" fill="#8A6A2F" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.2h18v11.2H3Z"/><path d="M3 8.2 12 14.2 21 8.2"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">theHarvester</text>
+</svg>

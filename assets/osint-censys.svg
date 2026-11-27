@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="32" viewBox="0 0 109 32" role="img" aria-label="Censys">
+  <title>Censys</title>
+  <rect x="0.5" y="0.5" width="108" height="31" rx="7" fill="#1F4B99" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.4 19 5.2v6.2c0 4.4-2.8 7.2-7 8.8-4.2-1.6-7-4.4-7-8.8V5.2Z"/><path d="M8.4 12.1 11 14.6 16 9.2"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">Censys</text>
+</svg>

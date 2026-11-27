@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="32" viewBox="0 0 133 32" role="img" aria-label="Antigravity">
+  <title>Antigravity</title>
+  <rect x="0.5" y="0.5" width="132" height="31" rx="7" fill="#3C4043" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="8" ry="3.2"/><ellipse cx="12" cy="12" rx="3.2" ry="8"/><circle cx="12" cy="12" r="1.5" fill="#FFFFFF" stroke="none"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">Antigravity</text>
+</svg>

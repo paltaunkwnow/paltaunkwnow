@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="32" viewBox="0 0 99 32" role="img" aria-label="IntelX">
+  <title>IntelX</title>
+  <rect x="0.5" y="0.5" width="98" height="31" rx="7" fill="#7C3AED" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.2h8.2L19 8v12.8H6Z"/><path d="M14 3.4V8h4.6"/><path d="M8.6 12.2h6.2M8.6 15.4h4.2"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">IntelX</text>
+</svg>

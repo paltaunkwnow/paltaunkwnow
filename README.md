@@ -6,85 +6,72 @@
 
 Investigo en fuentes abiertas y trabajo en ciberseguridad. También diseño y construyo software de punta a punta.
 
-<a href="https://instagram.com/sql.sebas">
-  <img src="https://cdn.simpleicons.org/instagram" height="22" alt="Instagram" />
-</a>
-&nbsp;
-<a href="https://instagram.com/sql.sebas">@sql.sebas</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/sebastianrojascespedes">
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg" height="22" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sebastianrojascespedes">sebastianrojascespedes</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/paltaunkwnow">
-  <img src="https://img.shields.io/badge/paltaunkwnow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-</a>
+<a href="https://instagram.com/sql.sebas"><img src="assets/social-instagram.svg" height="32" alt="Instagram @sql.sebas" /></a>
+<a href="https://www.linkedin.com/in/sebastianrojascespedes"><img src="assets/social-linkedin.svg" height="32" alt="LinkedIn sebastianrojascespedes" /></a>
+<a href="https://github.com/paltaunkwnow"><img src="assets/social-github.svg" height="32" alt="GitHub paltaunkwnow" /></a>
+
+<h2>Manejo de modelos frontera</h2>
+
+<img src="assets/model-claude.svg" height="32" alt="Claude" />
+<img src="assets/model-gpt.svg" height="32" alt="GPT" />
+<img src="assets/model-gemini.svg" height="32" alt="Gemini" />
+<img src="assets/model-grok.svg" height="32" alt="Grok" />
+<img src="assets/model-cursor.svg" height="32" alt="Cursor" />
+<img src="assets/model-antigravity.svg" height="32" alt="Antigravity" />
+
+<h2>Full stack</h2>
+
+**Lenguajes**
+
+<img src="assets/lang-javascript.svg" height="32" alt="JavaScript" />
+<img src="assets/lang-typescript.svg" height="32" alt="TypeScript" />
+<img src="assets/lang-python.svg" height="32" alt="Python" />
+<img src="assets/lang-java.svg" height="32" alt="Java" />
+<img src="assets/lang-csharp.svg" height="32" alt="C#" />
+<img src="assets/lang-go.svg" height="32" alt="Go" />
+<img src="assets/lang-php.svg" height="32" alt="PHP" />
+<img src="assets/lang-kotlin.svg" height="32" alt="Kotlin" />
+<img src="assets/lang-swift.svg" height="32" alt="Swift" />
+
+**Frameworks**
+
+<img src="assets/fw-react.svg" height="32" alt="React" />
+<img src="assets/fw-next.svg" height="32" alt="Next.js" />
+<img src="assets/fw-angular.svg" height="32" alt="Angular" />
+<img src="assets/fw-vue.svg" height="32" alt="Vue" />
+<img src="assets/fw-node.svg" height="32" alt="Node.js" />
+<img src="assets/fw-django.svg" height="32" alt="Django" />
+<img src="assets/fw-spring.svg" height="32" alt="Spring" />
+<img src="assets/fw-dotnet.svg" height="32" alt=".NET" />
+<img src="assets/fw-laravel.svg" height="32" alt="Laravel" />
+<img src="assets/fw-flutter.svg" height="32" alt="Flutter" />
+<img src="assets/fw-tailwind.svg" height="32" alt="Tailwind" />
+<img src="assets/fw-express.svg" height="32" alt="Express" />
+
+<h2>OSINT</h2>
+
+<img src="assets/osint-shodan.svg" height="32" alt="Shodan" />
+<img src="assets/osint-censys.svg" height="32" alt="Censys" />
+<img src="assets/osint-maltego.svg" height="32" alt="Maltego" />
+<img src="assets/osint-harvester.svg" height="32" alt="theHarvester" />
+<img src="assets/osint-spiderfoot.svg" height="32" alt="SpiderFoot" />
+<img src="assets/osint-amass.svg" height="32" alt="Amass" />
+<img src="assets/osint-reconng.svg" height="32" alt="Recon-ng" />
+<img src="assets/osint-sherlock.svg" height="32" alt="Sherlock" />
+<img src="assets/osint-maigret.svg" height="32" alt="Maigret" />
+<img src="assets/osint-holehe.svg" height="32" alt="Holehe" />
+<img src="assets/osint-exiftool.svg" height="32" alt="ExifTool" />
+<img src="assets/osint-virustotal.svg" height="32" alt="VirusTotal" />
+<img src="assets/osint-wireshark.svg" height="32" alt="Wireshark" />
+<img src="assets/osint-framework.svg" height="32" alt="OSINT Framework" />
+<img src="assets/osint-wayback.svg" height="32" alt="Wayback Machine" />
+<img src="assets/osint-intelx.svg" height="32" alt="IntelX" />
+<img src="assets/osint-hunter.svg" height="32" alt="Hunter" />
+<img src="assets/osint-builtwith.svg" height="32" alt="BuiltWith" />
+
+<h2>Seguridad</h2>
+
+<img src="assets/sec-kali.svg" height="32" alt="Kali Linux" />
+<img src="assets/sec-burp.svg" height="32" alt="Burp Suite" />
 
 </div>
-
-<h2 align="center">Agentes</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&amp;logo=claudecode&amp;logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Cursor-111111?style=for-the-badge&amp;logo=cursor&amp;logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Antigravity-3C4043?style=for-the-badge" alt="Antigravity" />
-</p>
-
-<h2 align="center">Modelos frontera</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude" />
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg" height="28" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/GPT-111111?style=for-the-badge" alt="GPT" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Grok-111111?style=for-the-badge" alt="Grok" />
-</p>
-
-<h2 align="center">Full stack</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=111111" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&amp;logo=prisma&amp;logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&amp;logo=supabase&amp;logoColor=111111" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-</p>
-
-<h2 align="center">OSINT</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Shodan-334155?style=for-the-badge" alt="Shodan" />
-  <img src="https://img.shields.io/badge/Censys-334155?style=for-the-badge" alt="Censys" />
-  <img src="https://img.shields.io/badge/Maltego-334155?style=for-the-badge" alt="Maltego" />
-  <img src="https://img.shields.io/badge/theHarvester-334155?style=for-the-badge" alt="theHarvester" />
-  <img src="https://img.shields.io/badge/SpiderFoot-334155?style=for-the-badge" alt="SpiderFoot" />
-  <img src="https://img.shields.io/badge/Amass-334155?style=for-the-badge" alt="Amass" />
-  <img src="https://img.shields.io/badge/Recon--ng-334155?style=for-the-badge" alt="Recon-ng" />
-  <img src="https://img.shields.io/badge/Sherlock-334155?style=for-the-badge" alt="Sherlock" />
-  <img src="https://img.shields.io/badge/Maigret-334155?style=for-the-badge" alt="Maigret" />
-  <img src="https://img.shields.io/badge/Holehe-334155?style=for-the-badge" alt="Holehe" />
-  <img src="https://img.shields.io/badge/ExifTool-334155?style=for-the-badge" alt="ExifTool" />
-  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&amp;logo=virustotal&amp;logoColor=white" alt="VirusTotal" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/OSINT_Framework-334155?style=for-the-badge" alt="OSINT Framework" />
-  <img src="https://img.shields.io/badge/Wayback_Machine-334155?style=for-the-badge" alt="Wayback Machine" />
-  <img src="https://img.shields.io/badge/IntelX-334155?style=for-the-badge" alt="IntelX" />
-  <img src="https://img.shields.io/badge/Hunter-334155?style=for-the-badge" alt="Hunter" />
-  <img src="https://img.shields.io/badge/BuiltWith-334155?style=for-the-badge" alt="BuiltWith" />
-</p>
-
-<h2 align="center">Seguridad</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" />
-</p>
-
