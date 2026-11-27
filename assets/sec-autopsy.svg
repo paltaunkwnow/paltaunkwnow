@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="32" viewBox="0 0 113 32" role="img" aria-label="Autopsy">
+  <title>Autopsy</title>
+  <rect x="0.5" y="0.5" width="112" height="31" rx="7" fill="#0F766E" stroke="#FFFFFF40" stroke-width="1"/>
+  <g transform="translate(10.00,8.50) scale(0.62500)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.2" cy="10.6" r="5"/><circle cx="9.2" cy="10.6" r="1.5" fill="#FFFFFF" stroke="none"/><path d="M12.8 14.2 19.2 20.6"/></g>
+  <text x="33.0" y="16.0" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" dominant-baseline="central">Autopsy</text>
+</svg>

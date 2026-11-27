@@ -71,7 +71,25 @@ Investigo en fuentes abiertas y trabajo en ciberseguridad. También diseño y co
 
 <h2>Seguridad</h2>
 
-<img src="assets/sec-kali.svg" height="32" alt="Kali Linux" />
-<img src="assets/sec-burp.svg" height="32" alt="Burp Suite" />
+**Blue team**
+
+<img src="assets/sec-splunk.svg" height="32" alt="Splunk" />
+<img src="assets/sec-elastic.svg" height="32" alt="Elastic" />
+<img src="assets/sec-sentinel.svg" height="32" alt="Microsoft Sentinel" />
+<img src="assets/sec-wazuh.svg" height="32" alt="Wazuh" />
+<img src="assets/sec-suricata.svg" height="32" alt="Suricata" />
+<img src="assets/sec-zeek.svg" height="32" alt="Zeek" />
+<img src="assets/sec-onion.svg" height="32" alt="Security Onion" />
+<img src="assets/sec-osquery.svg" height="32" alt="osquery" />
+<img src="assets/sec-sysmon.svg" height="32" alt="Sysmon" />
+<img src="assets/sec-velociraptor.svg" height="32" alt="Velociraptor" />
+<img src="assets/sec-misp.svg" height="32" alt="MISP" />
+<img src="assets/sec-sigma.svg" height="32" alt="Sigma" />
+<img src="assets/sec-yara.svg" height="32" alt="YARA" />
+<img src="assets/sec-autopsy.svg" height="32" alt="Autopsy" />
+<img src="assets/sec-volatility.svg" height="32" alt="Volatility" />
+<img src="assets/sec-thehive.svg" height="32" alt="TheHive" />
+<img src="assets/sec-qualys.svg" height="32" alt="Qualys" />
+<img src="assets/sec-openvas.svg" height="32" alt="OpenVAS" />
 
 </div>
