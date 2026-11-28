@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.gif" alt="Banner anime de Sebastian Rojas Céspedes, investigador OSINT" width="100%" />
+
 # Sebastian Rojas Céspedes
 
 **Investigador OSINT · Ciberseguridad · Full stack**
